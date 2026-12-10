@@ -8,7 +8,7 @@ A property editor for placing a single hotspot on an image, with percentage coor
 
 | Branch | Package major | Umbraco | .NET |
 | --- | --- | --- | --- |
-| `main` | 19 (currently `19.0.0-rc1`) | `19.0.0-rc1` to below 20 | 11 |
+| `main` | 19 | `19.0.0` to below 20 | 11 |
 | `v18/main` | 18 | 18 | 10 |
 | `v17/main` | 17 | 17 | 10 |
 
@@ -67,12 +67,12 @@ With the Release solution built and port 5219 free, run `pwsh -File scripts/test
 
 ```sh
 dotnet pack src/Umbraco.Community.ImageHotspot/Umbraco.Community.ImageHotspot.csproj -c Release -o artifacts
-pwsh -File scripts/verify-package.ps1 -PackagePath artifacts/Umbraco.Community.ImageHotspot.19.0.0-rc1.nupkg
+pwsh -File scripts/verify-package.ps1 -PackagePath artifacts/Umbraco.Community.ImageHotspot.19.0.0.nupkg
 ```
 
 Only the package is packed. Vite writes to its `wwwroot/`; the Razor static asset base is `App_Plugins/ImageHotspot`. Generated output is rebuilt before packaging. Consumers need neither Node.js nor client sources.
 
-When packaging changes, also install the nupkg in a separate clean template-generated site using Umbraco 19.0.0-rc1, without a project reference, and verify startup, editor registration and `/App_Plugins/ImageHotspot/` assets.
+When packaging changes, also install the nupkg in a separate clean template-generated site using Umbraco 19.0.0, without a project reference, and verify startup, editor registration and `/App_Plugins/ImageHotspot/` assets.
 
 The current v19 E2E suite covers single/multiple media pickers, saved and new child documents, click/drag, persistence and missing images. Block List, Block Grid and Library Element contexts have not been independently verified against this RC. Shared Library content has no unique containing document from which to inherit an image; configure the image on its own dataset.
 

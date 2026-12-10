@@ -8,7 +8,7 @@
     <StaticWebAssetBasePath>App_Plugins/ImageHotspot</StaticWebAssetBasePath>
   </PropertyGroup>
   <PropertyGroup>
-    <Version>19.0.0-rc1</Version>
+    <Version>19.0.0</Version>
     <PackageId>Umbraco.Community.ImageHotspot</PackageId>
     <Product>Umbraco.Community.ImageHotspot</Product>
     <Title>Umbraco Image Hotspot</Title>
@@ -23,7 +23,7 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Umbraco.Cms.Core" Version="[19.0.0-rc1,20.0.0)" />
+    <PackageReference Include="Umbraco.Cms.Core" Version="[19.0.0,20.0.0)" />
     <None Include="../../icon.png" Pack="true" PackagePath="/" />
     <None Include="../../docs/nuget-readme.md" Pack="true" PackagePath="README.md" />
     <Content Remove="Client/**" />

@@ -33,6 +33,6 @@ jobs:
         run: ./scripts/test-e2e.ps1
       - run: dotnet pack src/Umbraco.Community.ImageHotspot/Umbraco.Community.ImageHotspot.csproj -c Release --no-build -o artifacts
       - shell: pwsh
-        run: ./scripts/verify-package.ps1 -PackagePath artifacts/Umbraco.Community.ImageHotspot.19.0.0-rc1.nupkg
+        run: ./scripts/verify-package.ps1 -PackagePath artifacts/Umbraco.Community.ImageHotspot.19.0.0.nupkg
       - shell: pwsh
-        run: ./scripts/verify-package.test.ps1 -PackagePath artifacts/Umbraco.Community.ImageHotspot.19.0.0-rc1.nupkg
+        run: ./scripts/verify-package.test.ps1 -PackagePath artifacts/Umbraco.Community.ImageHotspot.19.0.0.nupkg

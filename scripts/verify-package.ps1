@@ -1,6 +1,6 @@
 param(
     [Parameter(Mandatory)][string]$PackagePath,
-    [string]$Version = '19.0.0-rc1'
+    [string]$Version = '19.0.0'
 )
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression
@@ -19,7 +19,7 @@ try {
     $metadata = $spec.package.metadata
     if ($metadata.id -ne 'Umbraco.Community.ImageHotspot' -or $metadata.version -ne $Version) { throw 'Wrong package ID/version' }
     $dependencies = @($metadata.dependencies.group.dependency)
-    if ($dependencies.Count -ne 1 -or $dependencies[0].id -ne 'Umbraco.Cms.Core' -or ($dependencies[0].version -replace ' ', '') -ne '[19.0.0-rc1,20.0.0)') { throw 'Wrong Umbraco dependencies' }
+    if ($dependencies.Count -ne 1 -or $dependencies[0].id -ne 'Umbraco.Cms.Core' -or ($dependencies[0].version -replace ' ', '') -ne '[19.0.0,20.0.0)') { throw 'Wrong Umbraco dependencies' }
     foreach ($required in @('lib/net11.0/ImageHotspot.dll', 'README.md', 'icon.png', 'staticwebassets/umbraco-package.json', 'staticwebassets/entrypoint.js')) {
         if ($required -notin $names) { throw "Missing package entry: $required" }
     }

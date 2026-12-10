@@ -1,9 +1,9 @@
 # Image Hotspot
 
-Version 19 targets **Umbraco 19.0.0-rc1 or later, below 20**, on .NET 11. For Umbraco 18 or 17, install the matching package major. This is a prerelease; verify it against your site before upgrading.
+Version 19 targets **Umbraco 19.0.0 or later, below 20**, on .NET 11. For Umbraco 18 or 17, install the matching package major.
 
 ```sh
-dotnet add package Umbraco.Community.ImageHotspot --version 19.0.0-rc1
+dotnet add package Umbraco.Community.ImageHotspot --version 19.0.0
 ```
 
 Registration is automatic through the package manifest and property converter. No startup code or Node.js installation is needed in a consuming site.
